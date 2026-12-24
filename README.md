@@ -1,5 +1,9 @@
 # relay-init-gateway
 
+[![CI](https://github.com/cybernhl/relay-init-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/cybernhl/relay-init-gateway/actions/workflows/ci.yml)
+
+Version: `v0.1.0-poc`（PoC 階段，介面可能變更）
+
 Init gateway — bootstrap signaling, signed match dispatch, backup init failover, ack/completion and tamper-report intake.
 
 Init Gateway：bootstrap 信令、簽章媒合下發、備援切換、ack/完成/竄改回報接收
