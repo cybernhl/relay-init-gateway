@@ -26,3 +26,7 @@ PoC 規劃中：機制已在本地 PoC 驗證，本 repo 為正式拆分骨架�
 ## 文件
 
 見 [docs/](docs/README.md)。
+
+## PoC 程式碼
+
+`relay_init_gateway/`：init_gateway（信令下發/ack/完成/竄改回報/備援切換）、cover_traffic（掩護流量）、dynsec（broker 動態帳號）。公開 broker 實測見 [docs/public-init-brokers.md](docs/public-init-brokers.md)，模板在 `templates/`。測試：`python3 tests/test_smoke.py`。
