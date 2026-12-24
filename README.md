@@ -25,7 +25,7 @@ Init Gateway：bootstrap 信令、簽章媒合下發、備援切換、ack/完成
 
 ## 狀態
 
-PoC 規劃中：機制已在本地 PoC 驗證，本 repo 為正式拆分骨架，尚未發布。
+PoC 已拆分進本 repo（`v0.1.0-poc`），機制經本地 PoC 與 smoke test 驗證；尚未發布正式版，介面可能變更。
 
 ## 文件
 
@@ -34,3 +34,14 @@ PoC 規劃中：機制已在本地 PoC 驗證，本 repo 為正式拆分骨架�
 ## PoC 程式碼
 
 `relay_init_gateway/`：init_gateway（信令下發/ack/完成/竄改回報/備援切換）、cover_traffic（掩護流量）、dynsec（broker 動態帳號）。公開 broker 實測見 [docs/public-init-brokers.md](docs/public-init-brokers.md)，模板在 `templates/`。測試：`python3 tests/test_smoke.py`。
+
+## History / 變更歷史
+
+| 日期 | 版本 | 變更 |
+|---|---|---|
+| 2026-12-24 | v0.1.0-poc | 初始骨架：README + docs/architecture.md（`0c49d4c`） |
+| 2026-12-24 | v0.1.0-poc | PoC 拆分進 repo：init_gateway、cover_traffic、dynsec、公開 broker 模板與實測 script/docs（`9874ca3`） |
+| 2026-12-24 | v0.1.0-poc | 補齊 .gitignore、LICENSE 佔位、SECURITY.md、CI workflow、版本 badge（`e080d44`） |
+| 2026-12-24 | v0.1.0-poc | README History 章節 + docs/CHANGELOG.md；修正狀態敘述，docs 索引補公開 broker 實測文件 |
+
+完整紀錄見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
