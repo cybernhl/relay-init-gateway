@@ -35,6 +35,8 @@ PoC 已拆分進本 repo（`v0.1.0-poc`），機制經本地 PoC 與 smoke test 
 
 `relay_init_gateway/`：init_gateway（信令下發/ack/完成/竄改回報/備援切換）、cover_traffic（掩護流量）、dynsec（broker 動態帳號）。公開 broker 實測見 [docs/public-init-brokers.md](docs/public-init-brokers.md)，模板在 `templates/`。測試：`python3 tests/test_smoke.py`。
 
+第一代 demo 定版：公開免費 init broker 設定 `config/init-brokers.gen1.json` + 環境變數範例 `config/gateway.env.example`，健康檢查 `scripts/healthcheck_init.py`；見 [docs/gen1-public-init.md](docs/gen1-public-init.md) 與 [docs/market-api-interface.md](docs/market-api-interface.md)（與 market-api Workers 版介面）。模組單一職責：config 載入/驗證、健康檢查、介面文件各自獨立。
+
 > PoC 轉正式規劃：[PRODUCTION-PLAN（relay-market-api 主副本）](https://github.com/cybernhl/relay-market-api/blob/main/docs/PRODUCTION-PLAN.md)，本 repo 不複製內容。
 
 ## History / 變更歷史
@@ -46,5 +48,6 @@ PoC 已拆分進本 repo（`v0.1.0-poc`），機制經本地 PoC 與 smoke test 
 | 2026-12-24 | v0.1.0-poc | 補齊 .gitignore、LICENSE 佔位、SECURITY.md、CI workflow、版本 badge（`e080d44`） |
 | 2026-12-24 | v0.1.0-poc | README History 章節 + docs/CHANGELOG.md；修正狀態敘述，docs 索引補公開 broker 實測文件 |
 | 2026-12-24 | v0.1.0-poc | README/docs 連結 PRODUCTION-PLAN 主副本（relay-market-api） |
+| 2026-12-24 | v0.1.0-poc | 第一代 demo 定版：公開免費 init 設定/備援清單、config loader、健康檢查腳本（實測 EMQX 兩台 OK）、market-api Workers 介面文件、升級自架觸發條件 |
 
 完整紀錄見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。

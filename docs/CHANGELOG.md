@@ -2,6 +2,8 @@
 
 ## v0.1.0-poc（2026-12-24）
 
+- 2026-12-24：第一代 demo 定版（工作線 D）：config/init-brokers.gen1.json（初始 broker.emqx.io + 備援清單）、gateway.env.example、relay_init_gateway/config.py（單一職責載入/驗證，拒明文與明文密語）、scripts/healthcheck_init.py（實測初始 791ms/往返 151ms、備援 CN 664ms/151ms OK；HiveMQ/Mosquitto TLS 握手逾時）、docs/gen1-public-init.md（升級自架觸發條件）、docs/market-api-interface.md（dispatch/ack/completed/tamper 事件）、tests/test_config.py
+
 - 2026-12-24：連結 PRODUCTION-PLAN 主副本（relay-market-api docs/PRODUCTION-PLAN.md），不複製內容
 
 - 2026-12-24：README History 章節 + docs/CHANGELOG.md；修正狀態敘述，docs 索引補公開 broker 實測文件
